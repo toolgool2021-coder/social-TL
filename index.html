@@ -485,6 +485,22 @@ html.nx-booting #nxLoadingScreen{background:radial-gradient(ellipse at 50% 38%,#
 #nxLoadRetry:not([hidden]){margin-top:24px;padding:10px 18px;border-radius:10px;border:1px solid #ffffff25;background:#151d2e;color:white}
 @keyframes nxOrbit{to{transform:rotate(360deg)}}@keyframes nxReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes nxSlide{from{transform:translateX(-110%)}to{transform:translateX(350%)}}
 @media(prefers-reduced-motion:reduce){#nxLoadingScreen *,#nxLoadingScreen *::before{animation:none!important}}
+</style><style id="nx-motion-v2">
+html.nx-booting #nxLoadingScreen{overflow:hidden;background:#080b14!important}
+#nxLoadingScreen::before,#nxLoadingScreen::after{content:"";position:absolute;pointer-events:none;z-index:-1;inset:-30%;background:radial-gradient(ellipse at 35% 40%,#4169df38,transparent 38%),radial-gradient(ellipse at 70% 65%,#8159db28,transparent 34%);animation:nxAtmosphere 9s ease-in-out infinite alternate}
+#nxLoadingScreen::after{inset:0;background:linear-gradient(115deg,transparent 35%,#8caaff0c 49%,transparent 63%);animation:nxLight 4s ease-in-out infinite}
+#nxLoadingScreen .nx-loader-mark{animation:nxLogoEnter .9s cubic-bezier(.18,.8,.25,1) both}
+#nxLoadingScreen .nx-loader-mark::after{content:"";position:absolute;inset:-23px;border:1px dashed #91b7ff38;border-radius:50%;animation:nxOrbit 9s linear infinite reverse}
+#nxLoadingScreen .nx-loader-avatar{animation:nxFloat 3s ease-in-out infinite;filter:drop-shadow(0 0 14px #7195ff55)}
+#nxLoadingScreen h2{animation:nxTitleEnter .9s .15s both}
+#nxLoadingScreen p{animation:nxReveal .8s .4s both}
+#nxLoadingScreen .nx-loader-track{animation:nxReveal .7s .55s both;box-shadow:0 0 18px #668aff22}
+@keyframes nxAtmosphere{from{transform:translate(-5%,-4%) rotate(-12deg)}to{transform:translate(5%,4%) rotate(12deg)}}
+@keyframes nxLight{0%,100%{transform:translateX(-90%)}60%{transform:translateX(90%)}}
+@keyframes nxLogoEnter{from{opacity:0;transform:scale(.65) rotate(-12deg);filter:blur(8px)}to{opacity:1;transform:scale(1) rotate(0);filter:blur(0)}}
+@keyframes nxFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes nxTitleEnter{from{opacity:0;letter-spacing:.3em;transform:translateY(12px)}to{opacity:1;letter-spacing:.12em;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#nxLoadingScreen *,#nxLoadingScreen::before,#nxLoadingScreen::after,#nxLoadingScreen *::before,#nxLoadingScreen *::after{animation:none!important}}
 </style></head>
 
 <body>
