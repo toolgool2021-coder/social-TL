@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "NEXORA",
+  "short_name": "NEXORA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ru",
+  "background_color": "#090b17",
+  "theme_color": "#090b17",
+  "icons": [
+    {
+      "src": "pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
