@@ -501,6 +501,13 @@ html.nx-booting #nxLoadingScreen{overflow:hidden;background:#080b14!important}
 @keyframes nxFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 @keyframes nxTitleEnter{from{opacity:0;letter-spacing:.3em;transform:translateY(12px)}to{opacity:1;letter-spacing:.12em;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){#nxLoadingScreen *,#nxLoadingScreen::before,#nxLoadingScreen::after,#nxLoadingScreen *::before,#nxLoadingScreen *::after{animation:none!important}}
+</style><style id="tl-support-link-style">
+.tl-support-link{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;min-height:36px;padding:7px 12px;border:1px solid rgba(127,127,127,.28);border-color:color-mix(in srgb,currentColor 23%,transparent);border-radius:999px;background:rgba(127,127,127,.07);color:inherit!important;font:inherit;font-size:12px;font-weight:600;line-height:1.2;text-decoration:none!important;white-space:nowrap;opacity:.86;transition:transform .2s ease,opacity .2s ease,border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+.tl-support-link:hover{opacity:1;transform:translateY(-1px);border-color:color-mix(in srgb,currentColor 42%,transparent);background:rgba(127,127,127,.11);box-shadow:0 5px 15px rgba(0,0,0,.10)}
+.tl-support-link:active{transform:scale(.985)}
+.tl-support-link:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){.tl-support-link{min-height:34px;padding:7px 10px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.tl-support-link{transition:none;animation:none;scroll-behavior:auto}}
 </style></head>
 
 <body>
@@ -989,6 +996,7 @@ html.nx-booting #nxLoadingScreen{overflow:hidden;background:#080b14!important}
           <a href="https://TLNexora.duckdns.org/">
             TLNexora.duckdns.org
           </a>
+          <a class="tl-support-link" href="https://support.toolgool.site/?product=nexora">Поддержка</a>
         </div>
       </footer>
     </main>
